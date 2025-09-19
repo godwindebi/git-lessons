@@ -1,0 +1,79 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.desktop-nav {
+    background-color: #333;
+     display: flex;
+    margin-top: 0;     
+}
+
+.desktop-nav a, .mobile-nav a{
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 1.5rem;
+    font-weight: 600;
+    padding: 10px;
+}
+.mobile-nav {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    background-color: #333;
+    top: 130px;
+    left: 0;
+    width: 100%;
+    padding: 1rem 2rem;
+    z-index: 10;
+}
+    
+
+
+.hamburger {
+    display: none;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+
+@media only screen and (max-width:768px) {
+    .desktop-nav {
+   display: none;
+}
+
+.mobile-nav {
+    display: flex;
+}
+
+}
+
+.product-cards {
+    background-color: blue;
+    display: grid;
+    grid-template-columns: repeat(autofit, minmax(330px, 1fr));
+    margin-top: 1.5rem;
+}
+
+.product-cards .cards{
+  background-color: red;
+  margin: 10px;
+}
+.section {
+    padding: 2rem;
+}
+.section h2 {
+    text-align: center;
+}
+footer {
+    background: #222;
+    color: #ffffff;
+    text-align: center;
+    padding: 2rem 0;
+}
+
+footer .socials a {
+    margin: 0 1rem;
+    text-decoration: none;
+    color: #f4c542;
+}
